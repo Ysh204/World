@@ -122,4 +122,4 @@ cargo run -p world-cli -- journal info /path/to/journal.jsonl
 
 ## License
 
-MIT OR Apache-2.0
+MIT 

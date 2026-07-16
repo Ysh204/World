@@ -2595,3 +2595,84 @@ Stack backtrace:
   18: git_midx_writer_dump
   19: BaseThreadInitThunk
   20: RtlUserThreadStart
+   3.200997600s  INFO prepare_target{force=false package_id=world-tokio v0.1.0 (\\wsl$\Ubuntu\home\yashg\projects\world\world-tokio) target="world_tokio"}: cargo::core::compiler::fingerprint: fingerprint error for world-tokio v0.1.0 (\\wsl$\Ubuntu\home\yashg\projects\world\world-tokio)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("world_tokio", ["lib"], "\\\\wsl$\\Ubuntu\\home\\yashg\\projects\\world\\world-tokio\\src\\lib.rs", Edition2021) }
+   3.201100600s  INFO prepare_target{force=false package_id=world-tokio v0.1.0 (\\wsl$\Ubuntu\home\yashg\projects\world\world-tokio) target="world_tokio"}: cargo::core::compiler::fingerprint:     err: failed to read `\\wsl$\Ubuntu\home\yashg\projects\world\target\debug\.fingerprint\world-tokio-0ed2a98bb0d11de8\test-lib-world_tokio`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_libgit2_prerelease
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+    Checking typenum v1.20.1
+    Checking cfg-if v1.0.4
+    Checking bytes v1.12.1
+    Checking cpufeatures v0.2.17
+    Checking hex v0.4.3
+    Checking windows-link v0.2.1
+    Checking pin-project-lite v0.2.17
+    Checking serde_core v1.0.228
+    Checking itoa v1.0.18
+    Checking memchr v2.8.3
+    Checking generic-array v0.14.7
+    Checking windows-sys v0.61.2
+    Checking getrandom v0.2.17
+    Checking once_cell_polyfill v1.70.2
+    Checking anstyle v1.0.14
+    Checking zmij v1.0.23
+    Checking thiserror v2.0.18
+    Checking zerocopy v0.8.54
+    Checking utf8parse v0.2.2
+    Checking rand_core v0.6.4
+    Checking unicode-ident v1.0.24
+    Checking colorchoice v1.0.5
+    Checking anstyle-parse v1.0.0
+    Checking is_terminal_polyfill v1.70.2
+    Checking strsim v0.11.1
+    Checking clap_lex v1.1.0
+    Checking proc-macro2 v1.0.106
+    Checking quote v1.0.46
+    Checking block-buffer v0.10.4
+    Checking crypto-common v0.1.7
+    Checking syn v2.0.119
+    Checking digest v0.10.7
+    Checking sha2 v0.10.9
+    Checking serde v1.0.228
+    Checking serde_json v1.0.150
+    Checking socket2 v0.6.5
+    Checking mio v1.2.2
+    Checking anstyle-wincon v3.0.11
+    Checking anstyle-query v1.1.5
+    Checking anstream v1.0.0
+    Checking tokio v1.52.4
+    Checking world-core v0.1.0 (\\wsl$\Ubuntu\home\yashg\projects\world\world-core)
+error: could not compile `world-core` (lib) due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `world-core` (lib test) due to 1 previous error
+    Checking world-macros v0.1.0 (\\wsl$\Ubuntu\home\yashg\projects\world\world-macros)
+    Checking clap_builder v4.6.2
+error: could not compile `world-macros` (lib test) due to 1 previous error
+error: could not compile `world-macros` (lib) due to 1 previous error
+    Checking ppv-lite86 v0.2.21
+    Checking rand_chacha v0.3.1
+    Checking rand v0.8.7
+    Checking clap v4.6.2

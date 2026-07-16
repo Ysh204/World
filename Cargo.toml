@@ -1,0 +1,64 @@
+[workspace]
+resolver = "2"
+members = [
+    "world-core",
+    "world-time",
+    "world-random",
+    "world-fs",
+    "world-net",
+    "world-http",
+    "world-env",
+    "world-process",
+    "world-record",
+    "world-replay",
+    "world-sim",
+    "world-journal",
+    "world-tokio",
+    "world-macros",
+    "world-test",
+    "world-cli",
+    "world",
+]
+default-members = ["world"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/world-rs/world"
+rust-version = "1.75"
+
+[workspace.dependencies]
+world-core = { path = "world-core" }
+world-time = { path = "world-time" }
+world-random = { path = "world-random" }
+world-fs = { path = "world-fs" }
+world-net = { path = "world-net" }
+world-http = { path = "world-http" }
+world-env = { path = "world-env" }
+world-process = { path = "world-process" }
+world-record = { path = "world-record" }
+world-replay = { path = "world-replay" }
+world-sim = { path = "world-sim" }
+world-journal = { path = "world-journal" }
+world-tokio = { path = "world-tokio" }
+world-macros = { path = "world-macros" }
+world-test = { path = "world-test" }
+world-cli = { path = "world-cli" }
+
+bytes = "1"
+thiserror = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+hex = "0.4"
+rand = "0.8"
+rand_chacha = "0.3"
+tokio = { version = "1", features = ["rt-multi-thread", "time", "fs", "net", "io-util", "macros", "sync"] }
+proc-macro2 = "1"
+quote = "1"
+syn = { version = "2", features = ["full"] }
+
+[profile.release]
+lto = true
+codegen-units = 1

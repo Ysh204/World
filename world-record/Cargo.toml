@@ -1,0 +1,21 @@
+[package]
+name = "world-record"
+description = "Effect recording and journal writers"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+world-core = { workspace = true }
+world-fs = { workspace = true }
+world-http = { workspace = true }
+bytes = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+sha2 = { workspace = true }
+
+[dev-dependencies]
+tokio = { workspace = true }

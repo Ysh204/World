@@ -1,0 +1,17 @@
+[package]
+name = "world-http"
+description = "Semantic HTTP client capability protocol"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+world-core = { workspace = true }
+world-time = { workspace = true }
+bytes = { workspace = true }
+thiserror = { workspace = true }
+
+[dev-dependencies]
+tokio = { workspace = true }

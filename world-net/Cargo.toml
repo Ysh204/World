@@ -1,0 +1,13 @@
+[package]
+name = "world-net"
+description = "Network capability protocols (DNS, TCP, UDP)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+world-core = { workspace = true }
+bytes = { workspace = true }
+thiserror = { workspace = true }

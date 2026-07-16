@@ -1,0 +1,14 @@
+[package]
+name = "world-time"
+description = "Monotonic and wall clock capability protocols"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+world-core = { workspace = true }
+
+[dev-dependencies]
+tokio = { workspace = true }

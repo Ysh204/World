@@ -1,0 +1,19 @@
+[package]
+name = "world-replay"
+description = "Strict, causal, and hybrid replay of effect journals"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+world-core = { workspace = true }
+world-record = { workspace = true }
+world-fs = { workspace = true }
+world-http = { workspace = true }
+bytes = { workspace = true }
+thiserror = { workspace = true }
+
+[dev-dependencies]
+tokio = { workspace = true }

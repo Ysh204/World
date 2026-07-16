@@ -1,0 +1,23 @@
+[package]
+name = "world-tokio"
+description = "Tokio runtime adapters for World capability protocols"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+world-core = { workspace = true }
+world-time = { workspace = true }
+world-random = { workspace = true }
+world-fs = { workspace = true }
+world-http = { workspace = true }
+world-net = { workspace = true }
+world-env = { workspace = true }
+bytes = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+
+[dev-dependencies]
+tokio = { workspace = true }

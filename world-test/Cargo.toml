@@ -1,0 +1,22 @@
+[package]
+name = "world-test"
+description = "Test helpers and fixtures for World capabilities"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+world-core = { workspace = true }
+world-time = { workspace = true }
+world-random = { workspace = true }
+world-fs = { workspace = true }
+world-http = { workspace = true }
+world-record = { workspace = true }
+world-replay = { workspace = true }
+world-sim = { workspace = true }
+bytes = { workspace = true }
+
+[dev-dependencies]
+tokio = { workspace = true }

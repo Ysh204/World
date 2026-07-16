@@ -1,0 +1,21 @@
+[package]
+name = "world-journal"
+description = "Journal facade — recording, replay, and simulation"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+world-core = { workspace = true }
+world-record = { workspace = true }
+world-replay = { workspace = true }
+world-sim = { workspace = true }
+world-http = { workspace = true }
+world-fs = { workspace = true }
+thiserror = { workspace = true }
+
+[dev-dependencies]
+tokio = { workspace = true }
+world-http = { workspace = true }

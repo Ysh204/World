@@ -1,0 +1,58 @@
+[package]
+name = "world"
+description = "Explicit, composable capabilities and observable effects for Rust"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[features]
+default = ["time", "random", "fs", "http", "record", "replay", "sim", "journal", "tokio"]
+time = ["dep:world-time"]
+random = ["dep:world-random"]
+fs = ["dep:world-fs"]
+net = ["dep:world-net"]
+http = ["dep:world-http", "time"]
+env = ["dep:world-env"]
+process = ["dep:world-process"]
+record = ["dep:world-record"]
+replay = ["dep:world-replay", "record"]
+sim = ["dep:world-sim", "time", "random", "fs", "http"]
+journal = ["dep:world-journal", "record", "replay", "sim"]
+tokio = ["dep:world-tokio", "time", "fs", "http"]
+macros = ["dep:world-macros"]
+test = ["dep:world-test"]
+
+[dependencies]
+world-core = { workspace = true }
+world-time = { workspace = true, optional = true }
+world-random = { workspace = true, optional = true }
+world-fs = { workspace = true, optional = true }
+world-net = { workspace = true, optional = true }
+world-http = { workspace = true, optional = true }
+world-env = { workspace = true, optional = true }
+world-process = { workspace = true, optional = true }
+world-record = { workspace = true, optional = true }
+world-replay = { workspace = true, optional = true }
+world-sim = { workspace = true, optional = true }
+world-journal = { workspace = true, optional = true }
+world-tokio = { workspace = true, optional = true }
+world-macros = { workspace = true, optional = true }
+world-test = { workspace = true, optional = true }
+
+[dev-dependencies]
+tokio = { workspace = true }
+bytes = { workspace = true }
+
+[[example]]
+name = "sync"
+required-features = ["http", "fs", "time", "test"]
+
+[[example]]
+name = "record_replay"
+required-features = ["record", "replay", "http"]
+
+[[example]]
+name = "simulate"
+required-features = ["sim"]

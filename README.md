@@ -1,5 +1,7 @@
 # World
 
+##Incomplete
+
 **World is a protocol for explicit, composable capabilities and observable effects — not one universal trait.**
 
 Every interaction with the outside world occurs through explicit authority-bearing values whose semantics can be interpreted, observed, restricted, simulated, and replayed.
